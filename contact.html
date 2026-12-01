@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ติดต่อ | Portfolio อารตี คาร์ริลล์ โอคีชูกวู</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { navy: { 900:'#0B1F3A', 800:'#12305A', 700:'#1B4478', 100:'#E6EDF6', 50:'#F4F7FB' }, gold: { 400:'#E8B04B', 500:'#D9982A' } },
+      fontFamily: { serif: ['"Noto Serif Thai"','serif'], sans: ['"Noto Sans Thai"','sans-serif'] }
+    } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-navy-900 text-white shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-serif font-bold text-lg tracking-wide">Aaratee <span class="text-gold-400">Portfolio</span></a>
+      <nav class="hidden md:flex items-center gap-7 text-sm">
+        <a href="index.html" class="py-5 border-b-2 border-transparent hover:text-gold-400">หน้าแรก</a>
+        <a href="about.html" class="py-5 border-b-2 border-transparent hover:text-gold-400">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="py-5 border-b-2 border-transparent hover:text-gold-400">ผลงาน</a>
+        <a href="activities.html" class="py-5 border-b-2 border-transparent hover:text-gold-400">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="py-5 border-b-2 border-gold-400 text-gold-400 font-medium" aria-current="page">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 rounded focus:outline-none focus-visible:ring-2 ring-gold-400" aria-label="เปิดเมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobileMenu" class="hidden md:hidden bg-navy-800 px-4 pb-3 text-sm">
+      <a href="index.html" class="block py-2">หน้าแรก</a>
+      <a href="about.html" class="block py-2">ประวัติส่วนตัว</a>
+      <a href="projects.html" class="block py-2">ผลงาน</a>
+      <a href="activities.html" class="block py-2">กิจกรรม/เกียรติบัตร</a>
+      <a href="contact.html" class="block py-2 text-gold-400 font-medium">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bg-navy-50 border-b border-navy-100">
+      <div class="max-w-6xl mx-auto px-4 py-10">
+        <h1 class="font-serif font-bold text-3xl text-navy-900">ติดต่อ</h1>
+        <p class="mt-2 text-slate-600">สนใจสอบถามข้อมูลเพิ่มเติมหรือนัดสัมภาษณ์ ติดต่อได้ตามช่องทางด้านล่าง</p>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-12">
+
+      <!-- ช่องทางติดต่อ -->
+      <div>
+        <h2 class="font-serif font-bold text-2xl text-navy-900">ช่องทางติดต่อ</h2>
+        <ul class="mt-6 space-y-4">
+          <li class="flex items-start gap-4">
+            <svg class="w-6 h-6 text-navy-700 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>
+            <div><p class="text-sm text-slate-500">อีเมล</p><a href="mailto:aaratee.sample@email.com" class="font-medium hover:underline">aaratee.sample@email.com</a></div>
+          </li>
+          <li class="flex items-start gap-4">
+            <svg class="w-6 h-6 text-navy-700 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+            <div><p class="text-sm text-slate-500">เบอร์โทรศัพท์</p><a href="tel:0812345678" class="font-medium hover:underline">081-234-5678</a></div>
+          </li>
+          <li class="flex items-start gap-4">
+            <svg class="w-6 h-6 text-navy-700 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v11H9l-5 4V5z"/></svg>
+            <div><p class="text-sm text-slate-500">Line ID</p><p class="font-medium">@aaratee.sample</p></div>
+          </li>
+          <li class="flex items-start gap-4">
+            <svg class="w-6 h-6 text-navy-700 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r="0.8" fill="currentColor"/></svg>
+            <div><p class="text-sm text-slate-500">Instagram</p><a href="#" class="font-medium hover:underline">@aaratee.sample</a></div>
+          </li>
+        </ul>
+        <!-- แก้อีเมล เบอร์โทร Line และ Instagram เป็นของจริงของคุณ -->
+
+        <div class="mt-8 flex items-center gap-5 bg-navy-50 rounded-xl p-5">
+          <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qrcode.png -->
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=8&data=https://line.me/ti/p/~aaratee.sample"
+               alt="QR Code Line" class="w-32 h-32 aspect-square object-cover rounded bg-white">
+          <div>
+            <p class="font-semibold">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+            <p class="text-sm text-slate-600 mt-1">QR Code นี้เป็นตัวอย่าง ให้เปลี่ยนเป็น QR Code ของคุณเอง</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ฟอร์ม -->
+      <div>
+        <h2 class="font-serif font-bold text-2xl text-navy-900">ส่งข้อความถึงฉัน</h2>
+        <form id="contactForm" class="mt-6 space-y-4" novalidate>
+          <div>
+            <label for="name" class="block text-sm font-medium mb-1">ชื่อ</label>
+            <input id="name" type="text" required class="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 ring-navy-700">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium mb-1">อีเมล</label>
+            <input id="email" type="email" required class="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 ring-navy-700">
+          </div>
+          <div>
+            <label for="msg" class="block text-sm font-medium mb-1">ข้อความ</label>
+            <textarea id="msg" rows="5" required class="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 ring-navy-700"></textarea>
+          </div>
+          <p id="formMsg" class="text-sm hidden" role="status"></p>
+          <button type="submit" class="px-6 py-3 rounded-lg bg-navy-900 text-white font-semibold hover:bg-navy-800 focus:outline-none focus-visible:ring-2 ring-gold-400">ส่งข้อความ</button>
+        </form>
+        <!-- ฟอร์มนี้เป็นตัวอย่างหน้าจอ ยังไม่ส่งข้อมูลจริง ถ้าต้องการรับข้อความ ให้เชื่อมกับบริการเช่น Formspree หรือ Google Forms -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="bg-navy-900 text-slate-300 text-sm">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4">
+      <div>
+        <p class="font-serif font-bold text-white text-base">อารตี คาร์ริลล์ โอคีชูกวู</p>
+        <p>โรงเรียนเตรียมอุดมศึกษา พัฒนาการ รัชดา</p>
+      </div>
+      <div class="flex gap-5">
+        <a href="index.html" class="hover:text-gold-400">หน้าแรก</a>
+        <a href="about.html" class="hover:text-gold-400">ประวัติ</a>
+        <a href="projects.html" class="hover:text-gold-400">ผลงาน</a>
+        <a href="activities.html" class="hover:text-gold-400">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-gold-400">ติดต่อ</a>
+      </div>
+    </div>
+    <p class="text-center text-xs text-slate-400 pb-6">© 2026 Portfolio เพื่อการสมัครเข้าศึกษาต่อ TCAS</p>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#E6EDF6"/><text x="50%" y="50%" fill="#1B4478" font-size="28" text-anchor="middle" font-family="sans-serif">ใส่รูปภาพของคุณที่นี่</text></svg>');
+    document.querySelectorAll('img').forEach(img => {
+      const fix = () => { if (!img.dataset.fb) { img.dataset.fb = 1; img.src = FALLBACK; } };
+      img.addEventListener('error', fix);
+      if (img.complete && img.naturalWidth === 0) fix();
+    });
+
+    // ---------- ฟอร์มติดต่อ (ตรวจข้อมูลเบื้องต้น) ----------
+    const form = document.getElementById('contactForm'), note = document.getElementById('formMsg');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const ok = document.getElementById("name").value.trim() && /^\S+@\S+\.\S+$/.test(form.email.value) && form.msg.value.trim();
+      note.classList.remove('hidden', 'text-green-700', 'text-red-600');
+      if (ok) { note.textContent = 'ส่งข้อความแล้ว ขอบคุณที่ติดต่อ'; note.classList.add('text-green-700'); form.reset(); }
+      else { note.textContent = 'กรุณากรอกชื่อ อีเมลที่ถูกต้อง และข้อความให้ครบ'; note.classList.add('text-red-600'); }
+    });
+  </script>
+</body>
+</html>

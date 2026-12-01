@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ประวัติส่วนตัว | Portfolio อารตี คาร์ริลล์ โอคีชูกวู</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { navy: { 900:'#0B1F3A', 800:'#12305A', 700:'#1B4478', 100:'#E6EDF6', 50:'#F4F7FB' }, gold: { 400:'#E8B04B', 500:'#D9982A' } },
+      fontFamily: { serif: ['"Noto Serif Thai"','serif'], sans: ['"Noto Sans Thai"','sans-serif'] }
+    } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-navy-900 text-white shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-serif font-bold text-lg tracking-wide">Aaratee <span class="text-gold-400">Portfolio</span></a>
+      <nav class="hidden md:flex items-center gap-7 text-sm">
+        <a href="index.html" class="py-5 border-b-2 border-transparent hover:text-gold-400">หน้าแรก</a>
+        <a href="about.html" class="py-5 border-b-2 border-gold-400 text-gold-400 font-medium" aria-current="page">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="py-5 border-b-2 border-transparent hover:text-gold-400">ผลงาน</a>
+        <a href="activities.html" class="py-5 border-b-2 border-transparent hover:text-gold-400">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="py-5 border-b-2 border-transparent hover:text-gold-400">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 rounded focus:outline-none focus-visible:ring-2 ring-gold-400" aria-label="เปิดเมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobileMenu" class="hidden md:hidden bg-navy-800 px-4 pb-3 text-sm">
+      <a href="index.html" class="block py-2">หน้าแรก</a>
+      <a href="about.html" class="block py-2 text-gold-400 font-medium">ประวัติส่วนตัว</a>
+      <a href="projects.html" class="block py-2">ผลงาน</a>
+      <a href="activities.html" class="block py-2">กิจกรรม/เกียรติบัตร</a>
+      <a href="contact.html" class="block py-2">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bg-navy-50 border-b border-navy-100">
+      <div class="max-w-6xl mx-auto px-4 py-10">
+        <h1 class="font-serif font-bold text-3xl text-navy-900">ประวัติส่วนตัว</h1>
+        <p class="mt-2 text-slate-600">รู้จักฉันให้มากขึ้น: การเรียน เป้าหมาย และทักษะ</p>
+      </div>
+    </section>
+
+    <!-- ประวัติ + รูป -->
+    <section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-5 gap-10 items-start">
+      <div class="md:col-span-2 space-y-4">
+        <!-- เปลี่ยนเป็นรูปถ่ายของคุณ/รูปบรรยากาศการเรียน: images/about1.jpg -->
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80"
+             alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-xl">
+        <!-- เปลี่ยนเป็นรูปมุมอ่านหนังสือ/ทำงานของคุณ: images/about2.jpg -->
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+             alt="มุมทำงานและอ่านหนังสือ" class="w-full aspect-video object-cover rounded-xl">
+      </div>
+
+      <div class="md:col-span-3">
+        <h2 class="font-serif font-bold text-2xl text-navy-900">ข้อมูลทั่วไป</h2>
+        <dl class="mt-4 grid grid-cols-3 gap-y-3 text-sm">
+          <dt class="text-slate-500">ชื่อ-นามสกุล</dt><dd class="col-span-2 font-medium">นางสาวอารตี คาร์ริลล์ โอคีชูกวู</dd>
+          <dt class="text-slate-500">ชื่อเล่น</dt><dd class="col-span-2 font-medium">อารตี <!-- แก้ชื่อเล่น --></dd>
+          <dt class="text-slate-500">วันเกิด</dt><dd class="col-span-2 font-medium">12 มีนาคม 2551 <!-- แก้วันเกิด --></dd>
+          <dt class="text-slate-500">สถานศึกษา</dt><dd class="col-span-2 font-medium">โรงเรียนเตรียมอุดมศึกษา พัฒนาการ รัชดา</dd>
+          <dt class="text-slate-500">แผนการเรียน</dt><dd class="col-span-2 font-medium">วิทย์-คณิต <!-- แก้แผนการเรียน --></dd>
+          <dt class="text-slate-500">เป้าหมาย</dt><dd class="col-span-2 font-medium">คณะวิทยาศาสตร์ สาขาวิทยาการคอมพิวเตอร์ <!-- แก้เป้าหมาย --></dd>
+        </dl>
+
+        <h2 class="font-serif font-bold text-2xl text-navy-900 mt-10">ข้อมูลการศึกษา</h2>
+        <ol class="mt-4 border-l-2 border-gold-400 pl-5 space-y-5">
+          <li>
+            <p class="font-semibold">มัธยมศึกษาตอนปลาย (ม.4-ม.6)</p>
+            <p class="text-sm text-slate-600">โรงเรียนเตรียมอุดมศึกษา พัฒนาการ รัชดา · 2567-ปัจจุบัน</p>
+          </li>
+          <li>
+            <p class="font-semibold">มัธยมศึกษาตอนต้น (ม.1-ม.3)</p>
+            <p class="text-sm text-slate-600">โรงเรียนตัวอย่าง กรุงเทพมหานคร · 2564-2566 <!-- แก้โรงเรียนเดิม --></p>
+          </li>
+        </ol>
+
+        <div class="mt-8 flex items-center gap-4 bg-navy-900 text-white rounded-xl p-5">
+          <p class="font-serif font-bold text-4xl text-gold-400">3.85</p>
+          <div>
+            <p class="font-semibold">เกรดเฉลี่ยสะสม (GPAX)</p>
+            <p class="text-sm text-slate-300">ถึงภาคเรียนที่ 1 ชั้น ม.6 <!-- แก้เกรดเฉลี่ยให้ตรงกับของจริง --></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statement of Purpose -->
+    <section class="bg-navy-50">
+      <div class="max-w-3xl mx-auto px-4 py-14">
+        <h2 class="font-serif font-bold text-2xl text-navy-900">Statement of Purpose</h2>
+        <div class="mt-5 space-y-4 leading-8 text-slate-700">
+          <p>ฉันเริ่มสนใจวิทยาการคอมพิวเตอร์ตอนอายุ 14 ปี เมื่อเขียนโปรแกรมคำนวณคะแนนสอบให้ชมรมของโรงเรียนเป็นครั้งแรก เห็นเพื่อน ๆ ใช้งานได้จริงแล้วรู้สึกว่าโค้ดไม่กี่บรรทัดช่วยคนได้</p>
+          <p>ตลอดสามปีที่ผ่านมา ฉันเรียนรู้ด้วยการลงมือทำ ทั้งโครงงานวิทยาศาสตร์ เว็บแอปช่วยอ่านหนังสือ และกิจกรรมจิตอาสาสอนน้องในชุมชน สิ่งเหล่านี้สอนให้ฉันรู้ว่าเทคโนโลยีที่ดีต้องเริ่มจากการเข้าใจปัญหาของคน</p>
+          <p>ฉันเลือกสาขานี้เพราะอยากพัฒนาเครื่องมือดิจิทัลที่ช่วยให้การศึกษาเข้าถึงทุกคนได้ง่ายขึ้น และเชื่อว่าพื้นฐานทางทฤษฎีที่เข้มแข็งร่วมกับประสบการณ์ที่สะสมมาจะทำให้ฉันเติบโตได้เต็มที่
+          <!-- แก้ Statement of Purpose ให้เป็นเรื่องราวของคุณเอง --></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ทักษะ -->
+    <section class="max-w-6xl mx-auto px-4 py-14">
+      <h2 class="font-serif font-bold text-2xl text-navy-900">ทักษะความสามารถ</h2>
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-5">
+        <div class="border border-slate-200 rounded-xl p-5">
+          <svg class="w-8 h-8 text-navy-700" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg>
+          <p class="mt-3 font-semibold">การเขียนโปรแกรม</p>
+          <p class="text-sm text-slate-600 mt-1">Python, HTML/CSS, JavaScript</p>
+        </div>
+        <div class="border border-slate-200 rounded-xl p-5">
+          <svg class="w-8 h-8 text-navy-700" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v6L4.5 18a2 2 0 001.8 3h11.4a2 2 0 001.8-3L15 9V3M8 3h8M7 15h10"/></svg>
+          <p class="mt-3 font-semibold">วิทยาศาสตร์และการทดลอง</p>
+          <p class="text-sm text-slate-600 mt-1">ออกแบบการทดลอง วิเคราะห์ข้อมูล</p>
+        </div>
+        <div class="border border-slate-200 rounded-xl p-5">
+          <svg class="w-8 h-8 text-navy-700" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12a2 2 0 012 2v6a2 2 0 01-2 2H9l-4 4v-4H3V5zM19 9h2v8h-2v3l-3-3"/></svg>
+          <p class="mt-3 font-semibold">ภาษาอังกฤษ</p>
+          <p class="text-sm text-slate-600 mt-1">IELTS 7.0 <!-- แก้คะแนน --></p>
+        </div>
+        <div class="border border-slate-200 rounded-xl p-5">
+          <svg class="w-8 h-8 text-navy-700" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8zM21 20v-2a4 4 0 00-3-3.9M16 2.1a4 4 0 010 7.8"/></svg>
+          <p class="mt-3 font-semibold">ทำงานเป็นทีม</p>
+          <p class="text-sm text-slate-600 mt-1">หัวหน้าโครงการ นำเสนอผลงาน</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="bg-navy-900 text-slate-300 text-sm">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4">
+      <div>
+        <p class="font-serif font-bold text-white text-base">อารตี คาร์ริลล์ โอคีชูกวู</p>
+        <p>โรงเรียนเตรียมอุดมศึกษา พัฒนาการ รัชดา</p>
+      </div>
+      <div class="flex gap-5">
+        <a href="index.html" class="hover:text-gold-400">หน้าแรก</a>
+        <a href="about.html" class="hover:text-gold-400">ประวัติ</a>
+        <a href="projects.html" class="hover:text-gold-400">ผลงาน</a>
+        <a href="activities.html" class="hover:text-gold-400">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-gold-400">ติดต่อ</a>
+      </div>
+    </div>
+    <p class="text-center text-xs text-slate-400 pb-6">© 2026 Portfolio เพื่อการสมัครเข้าศึกษาต่อ TCAS</p>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('hidden'));
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#E6EDF6"/><text x="50%" y="50%" fill="#1B4478" font-size="28" text-anchor="middle" font-family="sans-serif">ใส่รูปภาพของคุณที่นี่</text></svg>');
+    document.querySelectorAll('img').forEach(img => {
+      const fix = () => { if (!img.dataset.fb) { img.dataset.fb = 1; img.src = FALLBACK; } };
+      img.addEventListener('error', fix);
+      if (img.complete && img.naturalWidth === 0) fix();
+    });
+  </script>
+</body>
+</html>
